@@ -4,8 +4,8 @@ Alumno en Telegram -> **Bot** (Java, en mi computadora) -> **Servicio principal*
 
 | Pieza | Carpeta | URL publica |
 |---|---|---|
-| Servicio principal | `servicio-principal/` | PENDIENTE_URL_PRINCIPAL |
-| Servicio de multas (auxiliar) | `servicio-multas/` | PENDIENTE_URL_MULTAS |
+| Servicio principal | `servicio-principal/` | https://servicio-principal-production.up.railway.app |
+| Servicio de multas (auxiliar) | `servicio-multas/` | https://servicio-multas-production.up.railway.app |
 | Bot de Telegram | `bot-telegram/` | [@Rodrigo_4A_bot](https://t.me/Rodrigo_4A_bot) |
 
 ## Dominio
