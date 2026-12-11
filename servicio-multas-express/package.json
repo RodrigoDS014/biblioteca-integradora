@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.21.2"},"description":"Servicio de multas por atraso: una sola responsabilidad, sin base de datos.","main":"app.js","name":"servicio-multas-express","scripts":{"start":"node app.js"},"version":"1.0.0"}

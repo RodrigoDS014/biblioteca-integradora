@@ -6,6 +6,7 @@ Alumno en Telegram -> **Bot** (Java, en mi computadora) -> **Servicio principal*
 |---|---|---|
 | Servicio principal | `servicio-principal/` | https://servicio-principal-production.up.railway.app |
 | Servicio de multas (auxiliar) | `servicio-multas/` | https://servicio-multas-production.up.railway.app |
+| Servicio de multas en Express / Node.js (punto extra) | `servicio-multas-express/` | https://servicio-multas-express-production.up.railway.app |
 | Bot de Telegram | `bot-telegram/` | [@Rodrigo_4A_bot](https://t.me/Rodrigo_4A_bot) |
 
 ## Dominio
@@ -23,6 +24,25 @@ Alumno en Telegram -> **Bot** (Java, en mi computadora) -> **Servicio principal*
 
 Ejemplo: `GET /api/multas?seccion=Infantil&dias=3` -> `{"seccion":"Infantil","dias":3,"multaPorDia":3,"multaTotal":9}`.
 Una seccion que no esta en la tabla, o dias faltantes o negativos, responde 400.
+
+## Punto extra: servicio de multas en Node.js (Express)
+
+`servicio-multas-express/` es el mismo servicio de multas hecho en Node.js con Express, a partir de la
+plantilla `servicio-auxiliar/` del material de apoyo. Tiene el mismo endpoint, las mismas tarifas y las
+mismas respuestas que la version en Spring:
+
+```
+GET /api/multas?seccion=Infantil&dias=3  ->  {"seccion":"Infantil","dias":3,"multaPorDia":3,"multaTotal":9}
+```
+
+El servicio principal usa la version en Spring (la que pide la tarea); la de Express esta desplegada
+aparte. Para correrla en local:
+
+```
+cd servicio-multas-express
+npm install
+npm start            # puerto 3001
+```
 
 ## Servicio principal: endpoints
 
